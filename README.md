@@ -10,4 +10,4 @@ services:
 
 volumes:
   qdrant_data:
-```# hw-qdrant
+```
